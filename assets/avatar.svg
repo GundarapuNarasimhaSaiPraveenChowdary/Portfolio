@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="#00f0ff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="circle">
+      <circle cx="100" cy="100" r="85"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="100" cy="100" r="90" fill="url(#glow)" opacity="0.6"/>
+  <circle cx="100" cy="100" r="85" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="url(#border)" stroke-width="0.5" stroke-dasharray="4 6" opacity="0.5"/>
+
+  <g clip-path="url(#circle)">
+    <circle cx="100" cy="100" r="85" fill="url(#bg)"/>
+    <text x="100" y="108" font-family="'Inter','Segoe UI',sans-serif" font-size="64" font-weight="700" fill="url(#text)" text-anchor="middle" dominant-baseline="central" letter-spacing="-2">SG</text>
+  </g>
+
+  <circle cx="100" cy="100" r="85" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+  <circle cx="50" cy="50" r="3" fill="#00f0ff" opacity="0.6"/>
+  <circle cx="160" cy="60" r="2" fill="#8b5cf6" opacity="0.5"/>
+  <circle cx="155" cy="150" r="2.5" fill="#00f0ff" opacity="0.4"/>
+  <circle cx="45" cy="145" r="2" fill="#8b5cf6" opacity="0.5"/>
+</svg>

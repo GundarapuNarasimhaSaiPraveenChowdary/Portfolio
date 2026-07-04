@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saipraveen Gundarapu — Azure Data Engineer. Portfolio showcasing data engineering projects and experience." />
+  <title>Saipraveen Gundarapu — Data Engineer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       Navigation
+       ════════════════════════════════════════ -->
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="#home" class="logo">SG<span class="logo__dot">.</span></a>
+
+      <div class="nav-pill">
+        <nav role="navigation" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li><a href="#home" class="nav__link nav__link--active">Home</a></li>
+            <li><a href="#projects" class="nav__link">Portfolio</a></li>
+            <li><a href="#experience" class="nav__link">Experience</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header__actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="#contact" class="nav-cta">
+          <i class="fas fa-paper-plane" style="font-size:0.75em;"></i>
+          Get in Touch
+        </a>
+        <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════
+       Hero
+       ════════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow"></div>
+      <div class="hero__glow hero__glow--2"></div>
+    </div>
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="hero__chip"><i class="fas fa-database" style="font-size:0.65rem;"></i> Azure Data Engineer</span>
+        <h1 class="hero__name">Saipraveen<br />Gundarapu</h1>
+        <p class="hero__title">
+          Turning raw data into <span class="hero__title-accent">actionable insights</span>
+        </p>
+        <p class="hero__tagline">
+          Building scalable data pipelines and cloud-native solutions with Azure and modern data stack.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects <i class="fas fa-arrow-right" style="font-size:0.8em;"></i></a>
+          <a href="#contact" class="btn btn--outline">Get in Touch</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://linkedin.com/in/saipraveengundarapuapu-10b835208" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/saipraveengundarapu" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:saipraveen.gundarapu@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="data-shape">
+          <div class="data-shape__core">
+            <img src="assets/avatar.svg" alt="SG" class="data-shape__avatar" />
+          </div>
+          <div class="data-shape__ring"></div>
+          <div class="data-shape__ring data-shape__ring--2"></div>
+          <svg class="data-shape__lines" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="190" cy="190" r="160" stroke="url(#lineGrad)" stroke-width="0.3" stroke-dasharray="2 6"/>
+            <circle cx="190" cy="190" r="120" stroke="url(#lineGrad)" stroke-width="0.3" stroke-dasharray="3 8"/>
+            <circle cx="190" cy="190" r="80" stroke="url(#lineGrad)" stroke-width="0.3" stroke-dasharray="1 5"/>
+            <defs>
+              <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2997ff" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#2997ff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="data-shape__float data-shape__float--1"></div>
+          <div class="data-shape__float data-shape__float--2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       Projects
+       ════════════════════════════════════════ -->
+  <section id="projects" class="section section--alt">
+    <div class="container">
+      <header class="section-header reveal">
+        <p class="section-header__label">Portfolio</p>
+        <h2 class="section-header__title">Featured Projects</h2>
+        <p class="section-header__subtitle">
+          End-to-end data solutions built on Azure, from ingestion to visualization.
+        </p>
+      </header>
+      <div class="projects-grid">
+        <a href="#" class="project-card reveal reveal-delay-1">
+          <div class="project-card__front">
+            <div class="project-card__icon"><i class="fas fa-warehouse"></i></div>
+            <span class="project-card__name">Azure Data Lake<br />Analytics Pipeline</span>
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__overlay-title">Data Lake Analytics Pipeline</span>
+            <p class="project-card__overlay-desc">Scalable ETL pipeline ingesting 5TB+ data into Azure Data Lake Store with real-time processing via Databricks and Delta Lake.</p>
+            <div class="project-card__tags">
+              <span class="tag">ADLS</span>
+              <span class="tag">Databricks</span>
+              <span class="tag">Delta Lake</span>
+              <span class="tag">PySpark</span>
+            </div>
+            <span class="project-card__btn"><i class="fab fa-github"></i> View Code</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card reveal reveal-delay-2">
+          <div class="project-card__front">
+            <div class="project-card__icon"><i class="fas fa-brain"></i></div>
+            <span class="project-card__name">Real-Time<br />Streaming Analytics</span>
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__overlay-title">Real-Time Streaming Analytics</span>
+            <p class="project-card__overlay-desc">Event-driven pipeline using Azure Event Hubs and Stream Analytics for real-time dashboards.</p>
+            <div class="project-card__tags">
+              <span class="tag">Event Hubs</span>
+              <span class="tag">Stream Analytics</span>
+              <span class="tag">Power BI</span>
+            </div>
+            <span class="project-card__btn"><i class="fab fa-github"></i> View Code</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card reveal reveal-delay-3">
+          <div class="project-card__front">
+            <div class="project-card__icon"><i class="fas fa-robot"></i></div>
+            <span class="project-card__name">AI-Powered<br />Data Quality Framework</span>
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__overlay-title">AI Data Quality Framework</span>
+            <p class="project-card__overlay-desc">Automated data quality monitoring with ML-based anomaly detection using Azure ML and Synapse Spark pools.</p>
+            <div class="project-card__tags">
+              <span class="tag">Azure ML</span>
+              <span class="tag">Synapse</span>
+              <span class="tag">Anomaly Detection</span>
+            </div>
+            <span class="project-card__btn"><i class="fab fa-github"></i> View Code</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card reveal reveal-delay-4">
+          <div class="project-card__front">
+            <div class="project-card__icon"><i class="fas fa-chart-line"></i></div>
+            <span class="project-card__name">Enterprise BI<br />&amp; Reporting Suite</span>
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__overlay-title">Enterprise BI &amp; Reporting</span>
+            <p class="project-card__overlay-desc">End-to-end BI solution with ADF, Azure SQL DW, and Power BI serving 500+ stakeholders.</p>
+            <div class="project-card__tags">
+              <span class="tag">ADF</span>
+              <span class="tag">Azure SQL DW</span>
+              <span class="tag">Power BI</span>
+            </div>
+            <span class="project-card__btn"><i class="fab fa-github"></i> View Code</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card reveal reveal-delay-5">
+          <div class="project-card__front">
+            <div class="project-card__icon"><i class="fas fa-shield-alt"></i></div>
+            <span class="project-card__name">Data Governance<br />&amp; Security Toolkit</span>
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__overlay-title">Data Governance Toolkit</span>
+            <p class="project-card__overlay-desc">Enterprise data lineage and cataloging using Azure Purview with custom classification rules and RBAC policies.</p>
+            <div class="project-card__tags">
+              <span class="tag">Purview</span>
+              <span class="tag">RBAC</span>
+              <span class="tag">Lineage</span>
+            </div>
+            <span class="project-card__btn"><i class="fab fa-github"></i> View Code</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card reveal reveal-delay-5">
+          <div class="project-card__front">
+            <div class="project-card__icon"><i class="fas fa-cloud-upload-alt"></i></div>
+            <span class="project-card__name">Hybrid Cloud<br />Migration Suite</span>
+          </div>
+          <div class="project-card__overlay">
+            <span class="project-card__overlay-title">Hybrid Cloud Migration</span>
+            <p class="project-card__overlay-desc">Migrated 20TB+ on-premise data estate to Azure with zero-downtime strategy using Azure Migrate and DMS tools.</p>
+            <div class="project-card__tags">
+              <span class="tag">Azure Migrate</span>
+              <span class="tag">DMS</span>
+              <span class="tag">Blob Storage</span>
+            </div>
+            <span class="project-card__btn"><i class="fab fa-github"></i> View Code</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       Experience
+       ════════════════════════════════════════ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <header class="section-header reveal">
+        <p class="section-header__label">Career</p>
+        <h2 class="section-header__title">Work Experience</h2>
+        <p class="section-header__subtitle">
+          3.5+ years of experience in data engineering at Capgemini, delivering scalable cloud solutions.
+        </p>
+      </header>
+      <div class="experience">
+        <div class="exp-card reveal">
+          <div class="exp-card__line"></div>
+          <div class="exp-card__body">
+            <p class="exp-card__date">Mar 2025 — Present</p>
+            <h3 class="exp-card__company">Capgemini</h3>
+            <p class="exp-card__role">Associate Consultant — Data Engineer</p>
+            <p class="exp-card__desc">
+              Leading the design and implementation of enterprise-scale data solutions on Microsoft Azure. Architecting data pipelines, optimizing performance, and guiding junior engineers on best practices.
+            </p>
+            <p class="exp-card__projects-title">Key Projects</p>
+            <div class="exp-card__project-list">
+              <div class="exp-card__project-item">
+                <p class="exp-card__project-name">Azure Data Lake Analytics Pipeline</p>
+                <p class="exp-card__project-desc">Architected a scalable ETL pipeline using Azure Data Lake Storage Gen2 and Databricks, processing 5TB+ data with Delta Lake for ACID transactions.</p>
+              </div>
+              <div class="exp-card__project-item">
+                <p class="exp-card__project-name">Real-Time Streaming Analytics</p>
+                <p class="exp-card__project-desc">Built an event-driven architecture with Azure Event Hubs and Stream Analytics for real-time dashboards, reducing reporting latency by 70%.</p>
+              </div>
+              <div class="exp-card__project-item">
+                <p class="exp-card__project-name">AI-Powered Data Quality Framework</p>
+                <p class="exp-card__project-desc">Developed automated data quality monitoring using Azure ML supervised models and Synapse Spark pools, improving data accuracy by 35%.</p>
+              </div>
+            </div>
+            <div class="exp-card__tags">
+              <span class="tag">Azure Data Lake</span>
+              <span class="tag">Databricks</span>
+              <span class="tag">Delta Lake</span>
+              <span class="tag">Event Hubs</span>
+              <span class="tag">Stream Analytics</span>
+              <span class="tag">Synapse</span>
+              <span class="tag">Azure ML</span>
+              <span class="tag">PySpark</span>
+              <span class="tag">ADF</span>
+              <span class="tag">Power BI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-card__line"></div>
+          <div class="exp-card__body">
+            <p class="exp-card__date">Jun 2022 — Feb 2025</p>
+            <h3 class="exp-card__company">Capgemini</h3>
+            <p class="exp-card__role">Analyst — Data Engineer</p>
+            <p class="exp-card__desc">
+              Built and maintained robust ETL pipelines and data warehousing solutions. Collaborated with cross-functional teams to understand requirements and translate them into technical designs.
+            </p>
+            <p class="exp-card__projects-title">Key Projects</p>
+            <div class="exp-card__project-list">
+              <div class="exp-card__project-item">
+                <p class="exp-card__project-name">Enterprise BI &amp; Reporting Suite</p>
+                <p class="exp-card__project-desc">Designed and deployed an end-to-end BI solution using Azure Data Factory, Azure SQL Data Warehouse, and Power BI serving 500+ stakeholders.</p>
+              </div>
+              <div class="exp-card__project-item">
+                <p class="exp-card__project-name">Data Governance &amp; Security Toolkit</p>
+                <p class="exp-card__project-desc">Implemented data lineage and cataloging with Azure Purview, creating custom classification rules and RBAC policies across the data estate.</p>
+              </div>
+              <div class="exp-card__project-item">
+                <p class="exp-card__project-name">Hybrid Cloud Migration Suite</p>
+                <p class="exp-card__project-desc">Led migration of 20TB+ on-premise data to Azure Blob Storage using Azure Migrate and Database Migration Service with zero downtime.</p>
+              </div>
+            </div>
+            <div class="exp-card__tags">
+              <span class="tag">ADF</span>
+              <span class="tag">Azure SQL DW</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Purview</span>
+              <span class="tag">Azure Migrate</span>
+              <span class="tag">DMS</span>
+              <span class="tag">Blob Storage</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       Contact
+       ════════════════════════════════════════ -->
+  <section id="contact" class="section section--alt">
+    <div class="container">
+      <header class="section-header reveal">
+        <p class="section-header__label">Connect</p>
+        <h2 class="section-header__title">Get in Touch</h2>
+        <p class="section-header__subtitle">
+          Have a project in mind or just want to say hello? I'd love to hear from you.
+        </p>
+      </header>
+      <div class="contact">
+        <div class="contact__info reveal reveal-delay-1">
+          <h3 class="contact__info-title">Let's build something great</h3>
+          <p class="contact__info-desc">
+            Whether you need a data pipeline architect, a cloud migration specialist,
+            or just want to connect — I'm always open to interesting conversations.
+          </p>
+          <div class="contact__detail">
+            <div class="contact__detail-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact__detail-label">Email</span>
+              <a href="mailto:saipraveen.gundarapu@example.com" class="contact__detail-value">saipraveen.gundarapu@example.com</a>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="contact__detail-label">Location</span>
+              <span class="contact__detail-value">Bengaluru, India</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <span class="contact__detail-label">Availability</span>
+              <span class="contact__detail-value">Open to freelance &amp; collaboration</span>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="https://linkedin.com/in/saipraveengundarapuapu-10b835208" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/saipraveengundarapu" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:saipraveen.gundarapu@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <form class="contact__form reveal reveal-delay-2" action="mailto:saipraveen.gundarapu@example.com" method="post" enctype="text/plain">
+          <div class="form__group">
+            <label class="form__label" for="name">Name</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form__group form__group--full">
+            <label class="form__label" for="message">Message</label>
+            <textarea class="form__input form__textarea" id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button class="btn btn--primary form__submit" type="submit">
+            Send Message  <i class="fas fa-paper-plane" style="font-size:0.8em;"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       Footer
+       ════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Built with <i class="fas fa-code"></i> &amp; <i class="fas fa-database"></i> &mdash; 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
